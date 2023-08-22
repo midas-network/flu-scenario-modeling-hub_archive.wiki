@@ -177,6 +177,8 @@ library(SMHvalidation)
 ```
 The package contains a `validate_submission()` function allowing the user to check their SMH submissions locally. 
 
+To validate round 4 data, please use the SMHvalidation package version 0.0.2 (last version).
+
 ### Prerequisite
 
 To test a submission file, the function requires multiple parameters:
