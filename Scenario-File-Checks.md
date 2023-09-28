@@ -113,10 +113,10 @@ target `inc hosp`, horizon `1`, age group `0-130` and, scenario `A`)
  
 |Round|Minimal number of weeks| Maximal number of weeks|
 |:---|:---:|:---:|
-|1 |42|42|
+|1 (round 1 2022-2023)|42|42|
 |2|29|29|
 |3|26|26|
-|4|39|39|
+|4 (round 1 2023-2024)|39|39|
  
 ### Column "location" (`test_location()`)
  
@@ -179,7 +179,7 @@ library(SMHvalidation)
 ```
 The package contains a `validate_submission()` function allowing the user to check their SMH submissions locally. 
 
-To validate round 4 data, please use the SMHvalidation package version 0.0.2 (last version).
+To validate round 1 2023-2024 data, please use the SMHvalidation package version 0.0.2 (last version).
 
 ### Prerequisite
 
@@ -210,9 +210,9 @@ validate_submission("PATH/TO/SUBMISSION", js_def, lst_gs, pop_path)
 ```
 If you want to test a previous round's submission:
 
-As the submission file format has been updated starting round 4 (September 2024), the latest
+As the submission file format has been updated starting round 1 2023-2024 (September 2023), the latest
 version of the validation will not run on previous file format. To use the validation
-on submission before round 4 please use the `SMHvalidation` package version 0.0.0.9.
+on submission before round 1 2023-2024 please use the `SMHvalidation` package version 0.0.0.9.
 
 ## File Visualization Running Locally (only for quantiles values)
 
