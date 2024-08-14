@@ -140,7 +140,7 @@ the report):
     included. In this case the submission file will have to be updated
     to be included in the corresponding SMH round.
 
-The example run should return a message:
+An example run can for example return a message:
 ```
 Run validation on files: 2024-08-11-MyTeam-MyModel.gz.parquet
 End of validation check: all the validation checks were successful
