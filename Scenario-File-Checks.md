@@ -85,10 +85,13 @@ Some additional optional parameters are available:
 -    `round_id`: character string, round identifier. This identifier is used to
       extract the associated round information from the `js_def` parameter.
       If `NULL` (default), extracted from path.
+-     `verbose`: Boolean, if `TRUE` (default) the report will contain additional
+       information about the sample pairing information in output report. 
+       **only available for submission with samples output type**
 
 ### Run the validation 
 
-To test the model output projections from Round 18, please use at least the version 0.1.0
+To test the model output projections from Round 1 2024-2025, please use at least the version 0.1.1
 of the validation package:
 
 #### Prerequisite
@@ -124,9 +127,11 @@ validate_submission(projection_path, js_def, pop_path = pop_path, n_decimal = 1,
 
 #### Output
 
-The function can generate 3 different outputs:
+The function can generate 3 different outputs (additional pairing 
+information on the `sample` output type might also be added to 
+the report):
 
--   message when the submission does not contain any issues
+-   message when the submission does not contain any issues 
 -   warning + report message when the submission contains one or
     multiple minor issues that do not prevent the submission from being
     included.
