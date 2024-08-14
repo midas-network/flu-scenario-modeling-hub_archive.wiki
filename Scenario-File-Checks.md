@@ -160,16 +160,6 @@ the package to validation previous round. As the validation requirement
 and parameter behavior as evolve with time, please refer to the past version
 of the documentation included in the package to run the validation function.
 
-As a warning:
-  * The vast majority of submissions done in 2021 will return an error on the 
-model_projection_date column as the rules and tests on this column have been 
-made and put in place only since 2022 (round 12).
-  * Also the observed data might have been corrected after the previous round's
-submissions and so, previous submissions might have an error saying:
-  `"Error: Some value(s) are inferior than the last observed cumulative death 
-count. Please check location(s): 39 "` (location 39 for example)
-
-
 ## File Visualization Running Locally (only for quantiles values)
 
 The [SMHvalidation R package](https://github.com/midas-network/SMHvalidation/)
